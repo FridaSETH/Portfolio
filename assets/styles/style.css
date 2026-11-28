@@ -1,11 +1,40 @@
 /*FRAMSIDE*/
 
 .titleContainer {
+    display: grid;
+    grid-template-columns: 7fr 5fr;
+    gap: 64px;
+    align-items: center;
+    min-height: calc(80svh - 120px);
+    margin-bottom: 100px;
+    padding: 32px 0 64px;
+}
+
+.titleColumn {
     display: flex;
     flex-direction: column;
-    margin-top: 40px;
-    margin-bottom: 100px;
     gap: 20px;
+}
+
+.titleImg {
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: 4px;
+    border: 1px solid black;
+}
+
+.titleImg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%; /* holder ansiktet i øvre halvdel */
+    display: block;
+}
+
+.titleActions {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
 }
 
 .wordWrapper{
@@ -136,14 +165,36 @@
     gap: 10px;
 }
 
+.prosjektsideImgContainer {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 4px;
+    margin-bottom: 60px;
+}
+
+.prosjektsideImgContainer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
 .prosjektsideBodyInnerSecond{
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
+
 /*OM MEG*/
 
+.aboutMain {
+    display: flex;
+    flex-direction: column;
+    padding-top: 50px;
+}
 
 .aboutContainer{
     display: flex;
@@ -159,9 +210,9 @@
     max-width: 460px;
 }
 
-.aboutContainerFirst h1{
+/* .aboutContainerFirst h1{
     margin-bottom: 12px;
-}
+} */
 
 .aboutContainerFirst p{
     font-size: 20px;
@@ -172,23 +223,6 @@
     margin-top: 40px;
     display: flex;
     flex-direction: column;
-}
-
-.aboutImg{
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    overflow: hidden;
-    border: 1px solid var(--color-ink);
-    border-radius: 4px;
-    box-sizing: border-box;
-    margin-bottom: 80px;
-}
-
-.aboutImg img{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
 }
 
 .aboutContainerSecond{
@@ -262,7 +296,7 @@
 
 .projectsGrid{
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    grid-template-columns: repeat(2, 1fr);
     gap: 40px 48px;
     margin-bottom: 100px;
 }
@@ -271,7 +305,7 @@
     display: flex;
     justify-content: space-between;
     font-family: "Overpass Mono", monospace;
-    font-size: 13px;
+    font-size: 16px;
     letter-spacing: 0.03em;
     color: var(--color-mute);
     margin-top: 16px;
@@ -282,7 +316,7 @@
     font-family: "Instrument Sans", sans-serif;
     font-size: 24px;
     color: var(--color-ink);
-    font-weight: 500;
+    font-weight: 600;
     text-decoration: none;
     border-bottom: 1px solid var(--color-ink);
     display: inline-block;
@@ -319,7 +353,7 @@ body{
     padding-top: 50px;
 }
 
-.navBar a {
+.navBar a{
     font-family: "Instrument Sans", sans-serif;
     font-style: normal;
     font-size: 24px;
@@ -328,7 +362,8 @@ body{
     cursor: pointer;
 }
 
-.navBar p {
+
+#name {
     font-family: "Instrument Sans", sans-serif;
     font-style: normal;
     font-size: 24px;
