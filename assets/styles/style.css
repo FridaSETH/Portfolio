@@ -188,6 +188,15 @@
     gap: 20px;
 }
 
+.projectSideIngress {
+    color: var(--color-ink);
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.15;
+}
+
 
 /*OM MEG*/
 
@@ -221,7 +230,6 @@
 }
 
 .aboutContainerSecond{
-    margin-top: 40px;
     display: flex;
     flex-direction: column;
 }
@@ -319,7 +327,6 @@
     color: var(--color-ink);
     font-weight: 600;
     text-decoration: none;
-    border-bottom: 1px solid var(--color-ink);
     display: inline-block;
     width: fit-content;
     margin-top: 16px;
@@ -327,7 +334,8 @@
 }
 
 .lesMer:hover{
-    opacity: 0.6;
+    /* opacity: 0.6; */
+    border-bottom: 1px solid var(--color-ink); 
 }
 
 
@@ -456,7 +464,18 @@ h4{
     font-weight: 600;
     line-height: normal;
     margin: 0;
-    }
+}
+
+h5{
+    color: var(--color-ink);
+    font-family: "Instrument Sans";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin: 0;
+}
+
 
 p{
     font-family: "Instrument Sans", sans-serif;
